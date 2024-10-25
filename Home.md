@@ -7,11 +7,11 @@ Titan is built on top of [Eclipse](https://www.eclipse.org/) platform and [Eclip
 
 T-invariant analysis       |  PNPL analysis menu
 :-------------------------:|:-------------------------:
-<img src="https://https://github.com/TITAN-Petri-Nets-Product-Lines/UpdateSite/tree/main/images/screenshot_1.png" alt="Screenshoot showing T-invariant analysis" width="400"/> | <img src="https://github.com/TITAN-Petri-Nets-Product-Lines/UpdateSite/tree/main/images/screenshot_2.png" alt="Screenshoot showing the PNPL analysis menu" width="400"/>
+<img src="https://https://github.com/TITAN-Petri-Nets-Product-Lines/wiki/tree/main/images/screenshot_1.png" alt="Screenshoot showing T-invariant analysis" width="400"/> | <img src="https://github.com/TITAN-Petri-Nets-Product-Lines/wiki/tree/main/images/screenshot_2.png" alt="Screenshoot showing the PNPL analysis menu" width="400"/>
 
 ## Source Code
-Download Titan on [GitHub](https://github.com/egomez26/titan) site.
-You can also find some [examples](https://github.com/TITAN-Petri-Nets-Product-Lines/UpdateSite/tree/main/samples).
+Download Titan on [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13993436.svg)](https://doi.org/10.5281/zenodo.13993436).
+You can also find some [examples](https://github.com/TITAN-Petri-Nets-Product-Lines/wiki/tree/main/samples).
 
 ## Publications
 * Elena Gómez-Martínez, Esther Guerra, Juan de Lara, Antonio Garmendia: **Lifted Structural Invariant Analysis of Petri Net Product Lines**. Journal of Logical and Algebraic Methods in Programming (2023). Vol 130. pp. 100824. DOI: [https://doi.org/10.1016/j.jlamp.2022.100824](https://doi.org/10.1016/j.jlamp.2022.100824)
